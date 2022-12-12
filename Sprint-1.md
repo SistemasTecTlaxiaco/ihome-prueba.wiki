@@ -1,6 +1,3 @@
-###  Ihome
-hola mundo
-
 ### Mockup
 mokup
 
